@@ -34,7 +34,7 @@ services:
       start_period: 10s
 
   gitlab-ee:
-    image: gitlab/gitlab-ee:${GITLAB_VERSION:-18.11.7-ee.0}
+    image: gitlab/gitlab-ee:${GITLAB_VERSION:-19.4.2-ee.0}
     container_name: gitlab-ee
     restart: unless-stopped
     hostname: gitlab
