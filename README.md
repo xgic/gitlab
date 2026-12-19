@@ -1,8 +1,14 @@
 # XGIC GitLab — Docker Compose template
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![GitLab EE](https://img.shields.io/badge/GitLab_EE-self--managed-8c8c8c?logo=gitlab&logoColor=white)](https://about.gitlab.com/pricing/?deployment=self-managed-deployment)
 [![Docker Compose](https://img.shields.io/badge/Docker-Compose-blue?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
+[![Producer release](https://img.shields.io/github/v/release/xgic/gitlab-dev?label=gitlab-dev&logo=github)](https://github.com/xgic/gitlab-dev/releases)
+[![GHCR image](https://img.shields.io/badge/GHCR-xgic--gitlab-blue?logo=github)](https://github.com/users/xgic/packages/container/package/xgic-gitlab)
+[![Use this template](https://img.shields.io/badge/GitHub-Use_this_template-24292f?logo=github)](https://github.com/xgic/gitlab/generate)
+[![CI](https://github.com/xgic/gitlab/actions/workflows/validate-compose.yml/badge.svg)](https://github.com/xgic/gitlab/actions/workflows/validate-compose.yml)
+[![GitLab EE](https://img.shields.io/static/v1?label=GitLab%20EE&message=19.4.2-ee.0&color=FC6D26&logo=gitlab&logoColor=white)](https://about.gitlab.com/install/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/docs/17/)
+[![Redis](https://img.shields.io/badge/Redis-8.8-D82C20?logo=redis&logoColor=white)](https://redis.io/docs/latest/)
 
 **End-user template** for a production-oriented **GitLab Enterprise Edition** stack on Docker Compose:
 
