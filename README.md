@@ -53,7 +53,7 @@ docker compose config
 docker compose up -d
 ```
 
-**Image pin:** Prefer a **semver** orchestration tag from [gitlab-dev releases](https://github.com/xgic/gitlab-dev/releases) (default in `.env.example`: **`0.1.0`**). Use `latest` only for lab rolling tips. Package: [ghcr.io/xgic/xgic-gitlab](https://github.com/users/xgic/packages/container/package/xgic-gitlab).
+**Image pin:** The committed default is `ghcr.io/xgic/xgic-gitlab:0.1.0`, the same tag as [gitlab-dev v0.1.0](https://github.com/xgic/gitlab-dev/releases/tag/v0.1.0). Later template releases keep that tag and the image tag equal. Package: [ghcr.io/xgic/xgic-gitlab](https://github.com/users/xgic/packages/container/package/xgic-gitlab).
 
 ### GitLab Enterprise Edition licensing (self-managed)
 
