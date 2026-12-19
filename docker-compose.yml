@@ -17,7 +17,7 @@ name: xgic-gitlab
 services:
   # Primary XGIC orchestration service (starts first; not blocked on GitLab EE healthy)
   xgic-gitlab:
-    image: ${XGIC_GITLAB_IMAGE:-ghcr.io/xgic/xgic-gitlab}:${XGIC_GITLAB_TAG:-latest}
+    image: ${XGIC_GITLAB_IMAGE:-ghcr.io/xgic/xgic-gitlab}:${XGIC_GITLAB_TAG:-0.1.0}
     container_name: xgic-gitlab
     restart: unless-stopped
     ports:

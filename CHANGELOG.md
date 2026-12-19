@@ -11,6 +11,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Gate language: remove “Human” prefix; use **Review and approval required before any remote action or merge to main** consistently across AGENTS, CONTRIBUTING, BASE-STANDARDS, and related docs.
 
+## [0.1.0] - 2026-12-19
+
+### Changed
+
+- Default the orchestration image to `ghcr.io/xgic/xgic-gitlab:0.1.0`, the same tag as the producer release.
+
 ## [1.0.0] - 2026-06-24
 
 ### Added
